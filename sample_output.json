@@ -1,0 +1,17 @@
+{
+  "decision": "human_review",
+  "ticket_id": "TCK-c415c530-48cb-4334-86be-a247660b71e8",
+  "reply_sent": true,
+  "issues_detected": [
+    "Policy expires in 12 days (30 days or less remaining).",
+    "Additional insured endorsement is not currently present on the policy.",
+    "Stated coverage minimum requirement of $2,000,000.00 exceeds policy limit of $1,500,000.00."
+  ],
+  "tools_called": [
+    "lookup_policy",
+    "check_compliance",
+    "create_ticket",
+    "send_reply"
+  ],
+  "reasoning_summary": "Blocked auto-approval due to compliance violation: Policy expires in 12 days (30 days or less remaining).; Additional insured endorsement is not currently present on the policy.; Stated coverage minimum requirement of $2,000,000.00 exceeds policy limit of $1,500,000.00."
+}
